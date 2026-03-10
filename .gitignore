@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+
+*.csv
+*.joblib
+AnalysisModel/.venv/
+AnalysisModel/data/cleaned_jobs.csv
+AnalysisModel/data/real_or_fake_jobs.csv
