@@ -255,7 +255,7 @@ This project is licensed under the **MIT License**.
 
 # 👨‍💻 Author
 
-**Ambarish Behera**
+**Aditya Kumar Rajpoot**
 
-MERN Developer • Machine Learning Enthusiast
-GitHub: https://github.com/theDragon278
+• Machine Learning Enthusiast
+GitHub: https://github.com/Adi031
